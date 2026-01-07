@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invistta Imobiliária - A mais completa de Palmas</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <style>
+        :root {
+            --primary: #ffd600;
+            --primary-dark: #917b08;
+            --dark: #1f1f1f;
+            --white: #ffffff;
+            --text: #3d3d3d;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text);
+        }
+
+        /* Hero Background */
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://imgs.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1syhgxTbVaNJUEv7lV3yqg5eD1Oyn4gikVZ39yExUcaf4KkXJtDMFv90thiZRw7xMjn8UQXbb4ty6CmI+OoNiQrU2N+Y-b+O2DiJ6nG-vz7al57YnLNWmRiYoiHtd7Ok4lO+AgGBG6AtveYnEA-2Lc9xSdFLAZSjcMgV13vip26Hz0B8CX1mIdlnv9VbXasiHGWQ==.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header e Logo */
+        header {
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 80px;
+        }
+
+        .contact-info {
+            color: var(--white);
+            text-align: right;
+        }
+
+        .contact-info a {
+            color: var(--white);
+            text-decoration: none;
+            margin-left: 15px;
+            font-weight: bold;
+        }
+
+        /* Formulário de Busca Central */
+        .search-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .search-container h1 {
+            color: var(--white);
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .search-box {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 8px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            max-width: 1000px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .search-box select, .search-box input {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            outline: none;
+        }
+
+        .search-box input {
+            flex: 2;
+            min-width: 250px;
+        }
+
+        .btn-search {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-search:hover {
+            background-color: #218838;
+        }
+
+        /* Redes Sociais Lateral/Footer */
+        .social-bar {
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social-bar a {
+            color: var(--white);
+            font-size: 20px;
+            transition: 0.3s;
+        }
+
+        .social-bar a:hover {
+            color: var(--primary);
+        }
+
+        @media (max-width: 768px) {
+            .search-box { flex-direction: column; width: 90%; }
+            header { flex-direction: column; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero-section">
+        <header>
+            <div class="logo">
+                <img src="https://imgs.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szBgxTLVGOsBXp7Jb3Tausvq7IyLq0m1NNXk6UBhFL-hPy3R-Wpsl805m2ZRl4RJ4mNBeU7a-tTKGwojTuY-E8RzRxL7zlvX-8uzYYObm77cD9pbUJWOWl+k4Std8ahgjbOIiSxGyBNjQZHRY-WDW+x+QFetNTWYFgkQUtyl5iQHheb+D0BNqgwyVN97+kQfKVKbpS0k=.png" alt="Invistta Logo">
+            </div>
+            
+            <div class="contact-info">
+                <a href="tel:06332150518"><i class="fa fa-phone"></i> (63) 3215-0518</a>
+                <a href="https://wa.me/5563999680568" target="_blank"><i class="fa fa-whatsapp"></i> (63) 9996-80568</a>
+            </div>
+        </header>
+
+        <main class="search-container">
+            <h1>A IMOBILIÁRIA MAIS COMPLETA DE PALMAS<br>
+                <small style="font-size: 1.2rem; opacity: 0.9;">Venda • Locação • Rural</small>
+            </h1>
+
+            <form class="search-box">
+                <select name="purpose">
+                    <option value="FOR_SALE">Comprar</option>
+                    <option value="FOR_RENT">Alugar</option>
+                </select>
+
+                <select name="type">
+                    <option value="">Tipo de Imóvel</option>
+                    <option value="house">Casa</option>
+                    <option value="apartment">Apartamento</option>
+                    <option value="farm">Fazenda/Rural</option>
+                    <option value="land">Lote</option>
+                </select>
+
+                <input type="text" placeholder="Digite condomínio, região, bairro ou cidade...">
+
+                <button type="submit" class="btn-search">Encontrar Imóvel</button>
+            </form>
+            
+            <div class="social-bar">
+                <a href="https://www.facebook.com/invisttanegocios/"><i class="fa fa-facebook"></i></a>
+                <a href="https://www.instagram.com/invistta/"><i class="fa fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@invistta."><i class="fa fa-youtube"></i></a>
+                <a href="https://www.linkedin.com/company/invisttacentrodenegocios/"><i class="fa fa-linkedin"></i></a>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
